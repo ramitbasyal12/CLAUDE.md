@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple guide to opening and choosing Agent Customizations in VS Code.">
+    <title>Agent Customizations — VS Code Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#top"><span class="brand-mark">✳</span> VS Code <span class="brand-muted">/ Agent guide</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#open">How to open</a>
+            <a href="#choose">Customization types</a>
+            <a class="nav-cta" href="#quick-start">Quick start <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero page-shell">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="status-dot"></span> YOUR WORKSPACE, YOUR RULES</div>
+                <h1>Make your AI<br>feel <span class="gradient-text">at home.</span></h1>
+                <p class="hero-description">Shape how Copilot works in VS Code with Agent Customizations. Start with one small instruction, then add the tools your workflow needs.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#open">Open the guide <span>↓</span></a>
+                    <a class="text-link" href="#choose">Explore customization types <span>→</span></a>
+                </div>
+                <p class="hero-note"><span>✦</span> No setup wizard required. Your first instruction can be plain Markdown.</p>
+            </div>
+            <div class="editor-card" aria-label="Example workspace customization file">
+                <div class="editor-topbar"><div class="window-dots"><i></i><i></i><i></i></div><span class="editor-tab"><span>✳</span> copilot-instructions.md</span><span class="editor-more">···</span></div>
+                <div class="editor-body">
+                    <div class="editor-line"><span class="line-number">1</span><span class="comment"># How we build in this repo</span></div>
+                    <div class="editor-line"><span class="line-number">2</span><span></span></div>
+                    <div class="editor-line"><span class="line-number">3</span><span>- Keep pages accessible and responsive.</span></div>
+                    <div class="editor-line"><span class="line-number">4</span><span>- Prefer small, reusable components.</span></div>
+                    <div class="editor-line"><span class="line-number">5</span><span>- Explain changes before editing files.</span></div>
+                    <div class="editor-line"><span class="line-number">6</span><span></span></div>
+                    <div class="editor-line"><span class="line-number">7</span><span class="cursor"></span></div>
+                </div>
+                <div class="editor-footer"><span><i></i> Workspace customization</span><span>Markdown · UTF-8</span></div>
+                <div class="floating-tag"><span>✦</span> Your project context, built in</div>
+            </div>
+            <div class="hero-orb"></div>
+        </section>
+
+        <section class="open-section page-shell" id="open">
+            <div class="section-heading">
+                <div class="eyebrow">01 — GET THERE</div>
+                <h2>Open Agent Customizations<br><span class="muted-heading">in a couple of clicks.</span></h2>
+                <p>Use the Command Palette to find the customization controls in your VS Code version.</p>
+            </div>
+            <div class="steps-grid">
+                <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌘</div><h3>Open the palette</h3><p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> on Windows or Linux, or <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> on macOS.</p></article>
+                <article class="step-card"><span class="step-number">02</span><div class="step-icon icon-teal">⌕</div><h3>Search customizations</h3><p>Type <span class="inline-code">Agent Customizations</span> and select the matching command. Or open Chat and look for its Configure or settings menu.</p></article>
+                <article class="step-card step-card-highlight"><span class="step-number">03</span><div class="step-icon icon-pink">↗</div><h3>Pick where it belongs</h3><p>Choose workspace scope to share rules with this project, or user scope for preferences you want in every project.</p></article>
+            </div>
+            <p class="version-note"><span>ⓘ</span> Menu names can vary slightly by VS Code version. If you don’t see the command, update VS Code and GitHub Copilot Chat.</p>
+        </section>
+
+        <section class="choose-section" id="choose">
+            <div class="page-shell">
+                <div class="section-heading choose-heading"><div class="eyebrow">02 — PICK YOUR TOOL</div><h2>One idea. The right<br><span class="muted-heading">customization for it.</span></h2><p>Start with the smallest building block that solves your problem.</p></div>
+                <div class="customization-grid">
+                    <article class="custom-card"><div class="card-icon icon-lime">✳</div><div class="card-meta">ALWAYS-ON <span>↗</span></div><h3>Instructions</h3><p>Share project-wide guidance like coding conventions and how to run tests.</p><div class="file-path">.github/copilot-instructions.md</div></article>
+                    <article class="custom-card"><div class="card-icon icon-purple">◈</div><div class="card-meta">ON DEMAND <span>↗</span></div><h3>Custom agents</h3><p>Create a focused specialist with its own role, tools, and way of working.</p><div class="file-path">.github/agents/*.agent.md</div></article>
+                    <article class="custom-card"><div class="card-icon icon-blue">⌁</div><div class="card-meta">REUSABLE TASK <span>↗</span></div><h3>Prompt files</h3><p>Save a repeatable task template you can run again with a slash command.</p><div class="file-path">.github/prompts/*.prompt.md</div></article>
+                    <article class="custom-card"><div class="card-icon icon-orange">✣</div><div class="card-meta">WHEN NEEDED <span>↗</span></div><h3>Skills</h3><p>Bundle domain knowledge and supporting files for specialized workflows.</p><div class="file-path">.github/skills/&lt;name&gt;/SKILL.md</div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-start page-shell" id="quick-start">
+            <div class="quick-copy"><div class="eyebrow">03 — TRY IT NOW</div><h2>Start with one<br>useful rule.</h2><p>Tell Copilot what matters in this project. Keep it specific, easy to follow, and useful across tasks.</p><a class="button button-light" href="#open">Back to the steps <span>↑</span></a></div>
+            <div class="snippet-card">
+                <div class="snippet-heading"><span>✳</span> copilot-instructions.md <span class="snippet-label">STARTER</span></div>
+                <pre><code><span class="snippet-comment"># Project guidelines</span>
+
+- Use semantic HTML and accessible labels.
+- Keep CSS responsive and organized.
+- Before changing files, explain the plan.
+- Run a quick check after each change.</code></pre>
+                <div class="snippet-footer">Save this in your workspace’s <strong>.github</strong> folder. <span>✦</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer page-shell"><a class="brand" href="#top"><span class="brand-mark">✳</span> VS Code <span class="brand-muted">/ Agent guide</span></a><p>Make the tools fit the way you think.</p><a class="back-top" href="#top">Back to top ↑</a></footer>
+</body>
+</html>
